@@ -8,7 +8,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>24</maven.compiler.release>
-        <exec.mainClass>com.mycompany.galaxyguardian.GalaxyGuardian</exec.mainClass>
+        <exec.mainClass>Game</exec.mainClass>
     </properties>
     <name>GalaxyDefender</name>
 </project>
