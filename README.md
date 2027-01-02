@@ -34,4 +34,4 @@ On macOS or Linux, use `:` instead of `;` in the second command. You can also op
 
 ## Author
 
-Md Tahsid Jaman Mahid: [portfolio](https://mahids-world.netlify.app/projects/space-shooter/) · [LinkedIn](https://www.linkedin.com/in/tahsid-jaman-mahid/)
+Md Tahsid Jaman Mahid: [portfolio](https://mahids-world.pages.dev/projects/space-shooter/) · [LinkedIn](https://www.linkedin.com/in/tahsid-jaman-mahid/)
